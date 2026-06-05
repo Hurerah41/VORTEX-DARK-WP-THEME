@@ -1,0 +1,22 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# WordPress/System backups
+*.zip
+*.tar.gz
+*.log
+
+# Temp/Cache files
+.system_generated/
+.gemini/
+/scratch/
